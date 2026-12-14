@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14211c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="거인의 비밀">
+<meta name="format-detection" content="telephone=no">
+<title>거인의 비밀</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="view"></main>
+<div id="timer" role="timer" hidden>
+  <span>휴식</span><strong id="timer-left"></strong>
+  <button type="button" id="timer-add">+30초</button>
+  <button type="button" id="timer-stop">끝내기</button>
+</div>
+<nav id="tabs" hidden>
+  <button type="button" data-tab="workout">운동</button>
+  <button type="button" data-tab="rm">1RM</button>
+  <button type="button" data-tab="more">안내·설정</button>
+</nav>
+<input type="file" id="xlsx-file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden>
+<input type="file" id="backup-file" accept=".json,application/json" hidden>
+<script type="module" src="app.js"></script>
+</body>
+</html>

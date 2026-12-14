@@ -1,0 +1,14 @@
+{
+  "name": "거인의 비밀",
+  "short_name": "거인의 비밀",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14211c",
+  "theme_color": "#14211c",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
